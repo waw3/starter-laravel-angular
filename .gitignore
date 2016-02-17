@@ -1,5 +1,4 @@
 /node_modules
-.env
 /public/css
 /public/js
 /public/build
@@ -69,3 +68,4 @@ com_crashlytics_export_strings.xml
 crashlytics.properties
 crashlytics-build.properties
 composer.lock
+config.bat
